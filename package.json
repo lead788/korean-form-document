@@ -1,6 +1,6 @@
 {
   "name": "korean-form-document",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "각종 서식을 입력값으로 자동 작성하고 AI 로 빈칸을 채우는 Node.js 라이브러리 | Automatically fill out standard forms from input data and let AI complete the blanks.",
   "keywords": [
     "korean",
