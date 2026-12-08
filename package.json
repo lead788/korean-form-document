@@ -1,0 +1,53 @@
+{
+  "name": "korean-form-document",
+  "version": "1.0.0",
+  "description": "각종 서식을 입력값으로 자동 작성하고 AI 로 빈칸을 채우는 Node.js 라이브러리 | Automatically fill out standard forms from input data and let AI complete the blanks.",
+  "keywords": [
+    "korean",
+    "korea",
+    "form-document",
+    "form-autofill",
+    "document-generation",
+    "서식자동작성",
+    "서식채우기",
+    "문서자동화",
+    "양식작성",
+    "계약서서식",
+    "신청서작성",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/form_document?utm_source=npm&utm_medium=lib&utm_campaign=korean-form-document",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-form-document.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-form-document/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
